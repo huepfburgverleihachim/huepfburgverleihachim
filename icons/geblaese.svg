@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 64" width="70" height="56" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="housing" x2="0" y2="1">
+      <stop stop-color="#ffe778"/>
+      <stop offset=".48" stop-color="#ffc21a"/>
+      <stop offset="1" stop-color="#f99b09"/>
+    </linearGradient>
+    <path id="blade" d="M29 33C24 29 24 24 29 23C34 22 36 25 33 28L31 33Z" fill="#c6d9e3"/>
+  </defs>
+  <ellipse cx="32" cy="58" rx="28" ry="3" fill="#162844" opacity=".12"/>
+  <path d="M21 16V9Q21 6 24 6H37Q40 6 40 9V16" stroke="#30455b" fill="none" stroke-width="5"/>
+  <path d="M17 49L13 57H48L44 46" fill="#3b5567" stroke="#243446" stroke-width="3"/>
+  <path d="M30 12H59V31H52A22 22 0 1 1 30 12Z" fill="url(#housing)" stroke="#995610" stroke-width="2.6"/>
+  <path d="M13 25Q19 15 31 16H52" fill="none" stroke="#fff5ad" stroke-width="2.8"/>
+  <rect x="55" y="10" width="6" height="23" rx="2" fill="#3e5a69" stroke="#243446" stroke-width="2"/>
+  <circle cx="30" cy="34" r="15.5" fill="#384f61" stroke="#233447" stroke-width="2.5"/>
+  <use href="#blade"/>
+  <use href="#blade" transform="rotate(72 30 34)"/>
+  <use href="#blade" transform="rotate(144 30 34)"/>
+  <use href="#blade" transform="rotate(216 30 34)"/>
+  <use href="#blade" transform="rotate(288 30 34)"/>
+  <circle cx="30" cy="34" r="4.3" fill="#ffc21a" stroke="#233447" stroke-width="2"/>
+  <path d="M66 15H70Q75 15 75 10M66 22H77M66 29H69Q74 29 74 34" stroke="#359bcd" stroke-width="3.3" fill="none"/>
+</svg>
